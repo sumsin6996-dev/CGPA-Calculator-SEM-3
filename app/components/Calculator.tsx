@@ -297,6 +297,13 @@ function GradingScaleReference({ semester, branch }: { semester: string; branch:
             'BMD / DT TW: min 20 / 50',
             'Mini Project Oral: min 10 / 25  |  TW: min 20 / 50',
         ],
+        'sem5-computer': [
+            'Theory External: min 24 / 60',
+            'Theory Internal: min 16 / 40',
+            'SE / CN / AI & SC / WMC Labs (TW & Oral): min 10 / 25 each',
+            'DWM Lab TW: min 10 / 25',
+            'IKS / LM TW: min 20 / 50',
+        ],
     };
 
     const key = `${semester}-${branch}`;
