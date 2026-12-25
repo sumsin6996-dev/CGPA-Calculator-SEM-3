@@ -429,7 +429,7 @@ const SEM4_COMPUTER_RAW = [
 // ─────────────────────────────────────────────────────────────────────────────
 // SEMESTER 5 – COMPUTER ENGINEERING (NEP 2020)
 // Theory: External (60) + Internal (40) = 100
-// Total Credits = 9
+// Total Credits = 15
 // ─────────────────────────────────────────────────────────────────────────────
 const SEM5_COMPUTER_RAW: RawSubject[] = [
     // Theory Subjects
@@ -454,6 +454,24 @@ const SEM5_COMPUTER_RAW: RawSubject[] = [
     {
         code: 'AI & SC',
         name: 'Artificial Intelligence & Soft Computing',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    {
+        code: 'DWM',
+        name: 'Datawarehouse & Mining',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    {
+        code: 'WMC',
+        name: 'Wireless and Mobile Communication',
         credits: 3,
         components: [
             { name: 'External', minMarks: 24, maxMarks: 60 },
@@ -511,7 +529,7 @@ export const SEMESTER_CONFIG: Record<
     sem5: {
         meta: {
             label: 'Semester 5',
-            totalCredits: 9,
+            totalCredits: 15,
             branches: [
                 { key: 'computer', label: 'Computer Engineering' },
             ],
@@ -520,7 +538,7 @@ export const SEMESTER_CONFIG: Record<
             computer: SEM5_COMPUTER_RAW.map(makeSubject),
         },
         practicalStartIndex: {
-            computer: 3,
+            computer: 5, // first 5 are theory subjects (SE, CN, AI & SC, DWM, WMC)
         },
     },
     // ── ADD SEMESTER 6, 7, 8 HERE ─────────────────────────────────────────
