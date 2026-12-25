@@ -429,7 +429,8 @@ const SEM4_COMPUTER_RAW = [
 // ─────────────────────────────────────────────────────────────────────────────
 // SEMESTER 5 – COMPUTER ENGINEERING (NEP 2020)
 // Theory: External (60) + Internal (40) = 100
-// Total Credits = 15
+// Labs: TW (25) + Oral (25) = 50
+// Total Credits = 17
 // ─────────────────────────────────────────────────────────────────────────────
 const SEM5_COMPUTER_RAW: RawSubject[] = [
     // Theory Subjects
@@ -476,6 +477,25 @@ const SEM5_COMPUTER_RAW: RawSubject[] = [
         components: [
             { name: 'External', minMarks: 24, maxMarks: 60 },
             { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    // Practicals / TW
+    {
+        code: 'SE Lab',
+        name: 'Software Engineering Lab',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+            { name: 'Oral', minMarks: 10, maxMarks: 25 },
+        ],
+    },
+    {
+        code: 'CN Lab',
+        name: 'Computer Network Lab',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+            { name: 'Oral', minMarks: 10, maxMarks: 25 },
         ],
     },
 ];
@@ -529,7 +549,7 @@ export const SEMESTER_CONFIG: Record<
     sem5: {
         meta: {
             label: 'Semester 5',
-            totalCredits: 15,
+            totalCredits: 17,
             branches: [
                 { key: 'computer', label: 'Computer Engineering' },
             ],
