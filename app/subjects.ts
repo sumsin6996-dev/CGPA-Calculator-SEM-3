@@ -430,7 +430,7 @@ const SEM4_COMPUTER_RAW = [
 // SEMESTER 5 – COMPUTER ENGINEERING (NEP 2020)
 // Theory: External (60) + Internal (40) = 100
 // Labs: TW (25) + Oral (25) = 50  [except DWM Lab: TW (25) only]
-// Total Credits = 19
+// Total Credits = 20
 // ─────────────────────────────────────────────────────────────────────────────
 const SEM5_COMPUTER_RAW: RawSubject[] = [
     // Theory Subjects
@@ -512,7 +512,7 @@ export const SEMESTER_CONFIG: Record<
     sem5: {
         meta: {
             label: 'Semester 5',
-            totalCredits: 19,
+            totalCredits: 20,
             branches: [
                 { key: 'computer', label: 'Computer Engineering' },
             ],
