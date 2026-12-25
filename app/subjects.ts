@@ -430,7 +430,8 @@ const SEM4_COMPUTER_RAW = [
 // SEMESTER 5 – COMPUTER ENGINEERING (NEP 2020)
 // Theory: External (60) + Internal (40) = 100
 // Labs: TW (25) + Oral (25) = 50  [except DWM Lab: TW (25) only]
-// Total Credits = 20
+// TW-only: IKS & LM TW (50) = 50
+// Total Credits = 24
 // ─────────────────────────────────────────────────────────────────────────────
 const SEM5_COMPUTER_RAW: RawSubject[] = [
     // Theory Subjects
@@ -461,7 +462,87 @@ const SEM5_COMPUTER_RAW: RawSubject[] = [
             { name: 'Internal', minMarks: 16, maxMarks: 40 },
         ],
     },
+    {
+        code: 'DWM',
+        name: 'Datawarehouse & Mining',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    {
+        code: 'WMC',
+        name: 'Wireless and Mobile Communication',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    // Practicals / TW
+    {
+        code: 'SE Lab',
+        name: 'Software Engineering Lab',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+            { name: 'Oral', minMarks: 10, maxMarks: 25 },
+        ],
+    },
+    {
+        code: 'CN Lab',
+        name: 'Computer Network Lab',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+            { name: 'Oral', minMarks: 10, maxMarks: 25 },
+        ],
+    },
+    {
+        code: 'AI & SC Lab',
+        name: 'Artificial Intelligence & Soft Computing Lab',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+            { name: 'Oral', minMarks: 10, maxMarks: 25 },
+        ],
+    },
+    {
+        code: 'DWM Lab',
+        name: 'Datawarehouse & Mining Lab',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+        ],
+    },
+    {
+        code: 'WMC Lab',
+        name: 'Wireless and Mobile Communication Laboratory',
+        credits: 1,
+        components: [
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
+            { name: 'Oral', minMarks: 10, maxMarks: 25 },
+        ],
+    },
+    {
+        code: 'IKS',
+        name: 'Indian Knowledge System',
+        credits: 2,
+        components: [
+            { name: 'TW', minMarks: 20, maxMarks: 50 },
+        ],
+    },
+    {
+        code: 'LM',
+        name: 'Leadership management',
+        credits: 2,
+        components: [
+            { name: 'TW', minMarks: 20, maxMarks: 50 },
+        ],
+    },
 ];
+
 
 // To add a new semester, insert a new key here with its branches.
 // ─────────────────────────────────────────────────────────────────────────────
@@ -512,7 +593,7 @@ export const SEMESTER_CONFIG: Record<
     sem5: {
         meta: {
             label: 'Semester 5',
-            totalCredits: 20,
+            totalCredits: 24,
             branches: [
                 { key: 'computer', label: 'Computer Engineering' },
             ],
