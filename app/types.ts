@@ -33,7 +33,7 @@ export interface CalculationResult {
 }
 
 // Semester selector type
-export type Semester = 'sem3' | 'sem4';
+export type Semester = 'sem3' | 'sem4' | 'sem5';
 
 // Metadata about each semester config entry
 export interface SemesterMeta {
