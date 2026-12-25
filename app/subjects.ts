@@ -429,7 +429,7 @@ const SEM4_COMPUTER_RAW = [
 // ─────────────────────────────────────────────────────────────────────────────
 // SEMESTER 5 – COMPUTER ENGINEERING (NEP 2020)
 // Theory: External (60) + Internal (40) = 100
-// Total Credits = 9
+// Total Credits = 15
 // ─────────────────────────────────────────────────────────────────────────────
 const SEM5_COMPUTER_RAW: RawSubject[] = [
     // Theory Subjects
@@ -511,7 +511,7 @@ export const SEMESTER_CONFIG: Record<
     sem5: {
         meta: {
             label: 'Semester 5',
-            totalCredits: 9,
+            totalCredits: 15,
             branches: [
                 { key: 'computer', label: 'Computer Engineering' },
             ],
@@ -520,7 +520,7 @@ export const SEMESTER_CONFIG: Record<
             computer: SEM5_COMPUTER_RAW.map(makeSubject),
         },
         practicalStartIndex: {
-            computer: 3,
+            computer: 5, // first 5 are theory subjects (SE, CN, AI & SC, DWM, WMC)
         },
     },
     // ── ADD SEMESTER 6, 7, 8 HERE ─────────────────────────────────────────
