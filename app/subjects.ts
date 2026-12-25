@@ -426,6 +426,42 @@ const SEM4_COMPUTER_RAW = [
 ];
 
 
+// ─────────────────────────────────────────────────────────────────────────────
+// SEMESTER 5 – COMPUTER ENGINEERING (NEP 2020)
+// Theory: External (60) + Internal (40) = 100
+// Total Credits = 9
+// ─────────────────────────────────────────────────────────────────────────────
+const SEM5_COMPUTER_RAW: RawSubject[] = [
+    // Theory Subjects
+    {
+        code: 'SE',
+        name: 'Software Engineering',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    {
+        code: 'CN',
+        name: 'Computer Network',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+    {
+        code: 'AI & SC',
+        name: 'Artificial Intelligence & Soft Computing',
+        credits: 3,
+        components: [
+            { name: 'External', minMarks: 24, maxMarks: 60 },
+            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+        ],
+    },
+];
+
 // To add a new semester, insert a new key here with its branches.
 // ─────────────────────────────────────────────────────────────────────────────
 export const SEMESTER_CONFIG: Record<
@@ -472,8 +508,23 @@ export const SEMESTER_CONFIG: Record<
             computer: 4, // first 4 are theory subjects (BFS, CT, DBMS, OS)
         },
     },
-    // ── ADD SEMESTER 5, 6, 7, 8 HERE ─────────────────────────────────────────
-    // sem5: { meta: {...}, branches: { computer: [...] }, practicalStartIndex: {...} },
+    sem5: {
+        meta: {
+            label: 'Semester 5',
+            totalCredits: 9,
+            branches: [
+                { key: 'computer', label: 'Computer Engineering' },
+            ],
+        },
+        branches: {
+            computer: SEM5_COMPUTER_RAW.map(makeSubject),
+        },
+        practicalStartIndex: {
+            computer: 3,
+        },
+    },
+    // ── ADD SEMESTER 6, 7, 8 HERE ─────────────────────────────────────────
+    // sem6: { meta: {...}, branches: { computer: [...] }, practicalStartIndex: {...} },
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
