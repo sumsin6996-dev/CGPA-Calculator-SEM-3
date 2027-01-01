@@ -38,7 +38,7 @@ A modern, production-ready CGPA calculator for Mumbai University Computer Engine
 | Discrete Structure and Graph Theory | External (60) + Internal (40) | 100 | 3 |
 | Analysis of Algorithms | External (60) + Internal (40) | 100 | 3 |
 | Computer Organization & Architecture | External (60) + Internal (40) | 100 | 3 |
-| Open Elective | External (60) + Internal (40) | 100 | 2 |
+| Open Elective | External (30) + Internal (20) | 50 | 2 |
 
 #### Practicals / TW
 | Subject | Components | Max Marks | Credits |
@@ -103,8 +103,8 @@ SGPA = Σ(Credit × Grade Point) / Σ(Credits)
 ## Minimum Marks Requirements
 
 ### Semester 3 — Computer Engineering
-- Theory External: min 24 / 60
-- Theory Internal: min 16 / 40
+- OE External: min 12 / 30 | Internal: min 8 / 20
+- Other Theory External: min 24 / 60 | Internal: min 16 / 40
 - Maths TW: min 10 / 25
 - AOA / COA Lab TW & OR: min 10 / 25 each
 - FSJP TW: min 20 / 50 | OR: min 10 / 25

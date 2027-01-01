@@ -74,8 +74,8 @@ const SEM3_COMPUTER_RAW = [
         name: 'Open Elective',
         credits: 2,
         components: [
-            { name: 'External', minMarks: 24, maxMarks: 60 },
-            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+            { name: 'External', minMarks: 12, maxMarks: 30 },
+            { name: 'Internal', minMarks: 8, maxMarks: 20 },
         ],
     },
     {
@@ -169,8 +169,8 @@ const SEM3_IT_RAW = [
         name: 'Open Elective',
         credits: 2,
         components: [
-            { name: 'External', minMarks: 24, maxMarks: 60 },
-            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+            { name: 'External', minMarks: 12, maxMarks: 30 },
+            { name: 'Internal', minMarks: 8, maxMarks: 20 },
         ],
     },
     {
@@ -264,8 +264,8 @@ const SEM3_EXTC_RAW = [
         name: 'Open Elective',
         credits: 2,
         components: [
-            { name: 'External', minMarks: 24, maxMarks: 60 },
-            { name: 'Internal', minMarks: 16, maxMarks: 40 },
+            { name: 'External', minMarks: 12, maxMarks: 30 },
+            { name: 'Internal', minMarks: 8, maxMarks: 20 },
         ],
     },
     {
