@@ -43,9 +43,9 @@ A modern, production-ready CGPA calculator for Mumbai University Computer Engine
 #### Practicals / TW
 | Subject | Components | Max Marks | Credits |
 |---------|-----------|-----------|---------|
-| AOA Lab | TW (25) + OR (25) | 50 | 1 |
-| COA Lab | TW (25) + OR (25) | 50 | 1 |
-| Full Stack Java Programming | TW (50) + OR (25) | 75 | 2 |
+| AOA Lab | OR (25) + TW (25) | 50 | 1 |
+| COA Lab | OR (25) + TW (25) | 50 | 1 |
+| Full Stack Java Programming | OR (25) + TW (50) | 75 | 2 |
 | Entrepreneurship Development | TW (50) | 50 | 2 |
 | Environmental Science & Engineering | TW (50) | 50 | 2 |
 
@@ -106,8 +106,8 @@ SGPA = Σ(Credit × Grade Point) / Σ(Credits)
 - OE External: min 12 / 30 | Internal: min 8 / 20
 - Other Theory External: min 24 / 60 | Internal: min 16 / 40
 - Maths TW: min 10 / 25
-- AOA / COA Lab TW & OR: min 10 / 25 each
-- FSJP TW: min 20 / 50 | OR: min 10 / 25
+- AOA / COA Lab OR & TW: min 10 / 25 each
+- FSJP OR: min 10 / 25 | TW: min 20 / 50
 - ED / ESE TW: min 20 / 50
 
 ### Semester 4 — Computer Engineering

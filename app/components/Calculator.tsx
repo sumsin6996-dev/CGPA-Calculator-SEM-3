@@ -270,8 +270,8 @@ function GradingScaleReference({ semester, branch }: { semester: string; branch:
             'Other Theory External: min 24 / 60',
             'Other Theory Internal: min 16 / 40',
             'Maths TW: min 10 / 25',
-            'AOA / COA Lab TW & OR: min 10 / 25',
-            'FSJP TW: min 20 / 50  |  OR: min 10 / 25',
+            'AOA / COA Lab OR & TW: min 10 / 25',
+            'FSJP OR: min 10 / 25  |  TW: min 20 / 50',
             'ED / ESE TW: min 20 / 50',
         ],
         'sem3-it': [
@@ -280,8 +280,8 @@ function GradingScaleReference({ semester, branch }: { semester: string; branch:
             'Other Theory External: min 24 / 60',
             'Other Theory Internal: min 16 / 40',
             'Maths TW: min 10 / 25',
-            'ADSA / SQL Lab TW & OR: min 10 / 25',
-            'FSJP TW: min 20 / 50  |  OR: min 10 / 25',
+            'ADSA / SQL Lab OR & TW: min 10 / 25',
+            'FSJP OR: min 10 / 25  |  TW: min 20 / 50',
             'ED / ES TW: min 20 / 50',
         ],
         'sem3-extc': [
@@ -290,8 +290,8 @@ function GradingScaleReference({ semester, branch }: { semester: string; branch:
             'Other Theory External: min 24 / 60',
             'Other Theory Internal: min 16 / 40',
             'Maths TW: min 10 / 25',
-            'EDLC / DSD Lab TW & OR: min 10 / 25',
-            'C++ & Java TW: min 20 / 50  |  OR: min 10 / 25',
+            'EDLC / DSD Lab OR & TW: min 10 / 25',
+            'C++ & Java OR: min 10 / 25  |  TW: min 20 / 50',
             'ED / ESE TW: min 20 / 50',
         ],
         'sem4-computer': [

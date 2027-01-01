@@ -83,8 +83,8 @@ const SEM3_COMPUTER_RAW = [
         name: 'Analysis of Algorithms Lab',
         credits: 1,
         components: [
-            { name: 'TW', minMarks: 10, maxMarks: 25 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
         ],
     },
     {
@@ -92,8 +92,8 @@ const SEM3_COMPUTER_RAW = [
         name: 'Computer Organization & Architecture Lab',
         credits: 1,
         components: [
-            { name: 'TW', minMarks: 10, maxMarks: 25 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
         ],
     },
     {
@@ -101,8 +101,8 @@ const SEM3_COMPUTER_RAW = [
         name: 'Full Stack Java Programming',
         credits: 2,
         components: [
-            { name: 'TW', minMarks: 20, maxMarks: 50 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 20, maxMarks: 50 },
         ],
     },
     {
@@ -178,8 +178,8 @@ const SEM3_IT_RAW = [
         name: 'Advanced Data Structure & Analysis Lab',
         credits: 1,
         components: [
-            { name: 'TW', minMarks: 10, maxMarks: 25 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
         ],
     },
     {
@@ -187,8 +187,8 @@ const SEM3_IT_RAW = [
         name: 'SQL Lab',
         credits: 1,
         components: [
-            { name: 'TW', minMarks: 10, maxMarks: 25 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
         ],
     },
     {
@@ -196,8 +196,8 @@ const SEM3_IT_RAW = [
         name: 'Full Stack Java Programming',
         credits: 2,
         components: [
-            { name: 'TW', minMarks: 20, maxMarks: 50 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 20, maxMarks: 50 },
         ],
     },
     {
@@ -273,8 +273,8 @@ const SEM3_EXTC_RAW = [
         name: 'Electronic Devices and Linear Circuits Lab',
         credits: 1,
         components: [
-            { name: 'TW', minMarks: 10, maxMarks: 25 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
         ],
     },
     {
@@ -282,8 +282,8 @@ const SEM3_EXTC_RAW = [
         name: 'Digital System Design Lab',
         credits: 1,
         components: [
-            { name: 'TW', minMarks: 10, maxMarks: 25 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 10, maxMarks: 25 },
         ],
     },
     {
@@ -291,8 +291,8 @@ const SEM3_EXTC_RAW = [
         name: 'C++ and Java Programming',
         credits: 2,
         components: [
-            { name: 'TW', minMarks: 20, maxMarks: 50 },
             { name: 'OR', minMarks: 10, maxMarks: 25 },
+            { name: 'TW', minMarks: 20, maxMarks: 50 },
         ],
     },
     {
